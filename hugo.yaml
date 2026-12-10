@@ -23,7 +23,8 @@ pagination:
 
 languages:
   zh:
-    languageName: "中文"
+    # languageName: "中文"
+    label: "中文"
     weight: 10
     taxonomies:
       category: categories
@@ -50,7 +51,7 @@ languages:
           url: about
           weight: 15
   en:
-    languageName: "English"
+    label: "English"
     weight: 1
     taxonomies:
       category: categories
@@ -124,4 +125,4 @@ params:
   homeInfoParams:
     Title: "Rainux || Heruos || 花酒锄作田"
     Content: |
-      Make life better
+      Color my life with the chaos of trouble
