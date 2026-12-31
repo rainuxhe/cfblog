@@ -1,5 +1,5 @@
 baseURL: https://heruos.top/
-languageCode: "zh"
+locale: "zh"
 DefaultContentLanguage: "zh"
 title: Rainux
 theme: ["PaperMod"]
