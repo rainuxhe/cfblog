@@ -1,7 +1,7 @@
 +++
 date = '2027-01-01T10:32:42+08:00'
 lastmod = '2027-01-01T10:32:42+08:00'
-draft = true
+draft = false
 isCJKLanguage = true
 title = '2027年度个人计划'
 description = '2027年度个人计划，阅读、影视、运动、学习等'
