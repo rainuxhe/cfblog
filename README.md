@@ -104,3 +104,4 @@ content/
 
 - 本地预览：`hugo server -D`
 - 实际部署：`push` 到 GitHub 仓库，自动触发 Cloudflare Pages 构建部署
+- PaperMod 主题模板使用了 Hugo v0.148.0 才引入的 `.Language.Direction` / `.Language.Label` / `.Language.Locale`，而 Cloudflare 默认 Hugo 版本较旧（v0.147.7），需在 Cloudflare 构建环境变量中设置 `HUGO_VERSION=0.169.0`（与本地版本保持一致）
